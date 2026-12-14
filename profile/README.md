@@ -159,21 +159,21 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-13 18:00 UTC | @github-actions[bot] | published a release nightly-20261213 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261213)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-13 11:12 UTC | @coccinella-labs-harper[bot] | closed issue [#943: \[chore\] Enable merge queue and consolidate workflow docs](https://github.com/coccinella-labs/harper/issues/943) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-13 11:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/943) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-13 10:40 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-352.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-352.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-13 07:58 UTC | @github-actions[bot] | published a release nightly-20261213-0758-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261213-0758-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-12 21:51 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/d30d879ba05badbfad9e2c75a6c6d64350c8abfb...e0533d8aa997600e51e6d7ed0dc2a67f38df9dec)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
 | 2026-12-12 13:19 UTC | @coccinella-labs-harper[bot] | closed issue [#947: \[follow-up\] re-enable security audit action (CVSS 4.0 iss…](https://github.com/coccinella-labs/harper/issues/947) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-12 13:18 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/947) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-12 13:01 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/dd1f4c4ad489d0076c54ce3a0fd8f360869f161a...af426d91441749a3e6dbd84600a42c31d345eab5)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
 | 2026-12-12 12:53 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-351.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-351.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-12 12:06 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/924e4402e9921785a8e6ac5c709e4c3bc26ec75f...4d323aa55915c9ccd12a8ae6f5262be0defff9a7)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-12 12:06 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/8994791fdbbc406c7c1132e02065a3d44d58f85b...6fd1a88f58b57e7585ccb63070f8c4d3edd7af8d)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-12 10:07 UTC | @github-actions[bot] | published a release nightly-20261212-1007-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261212-1007-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-12 07:58 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/1320d80824f8dfeff164010feda81b95455b6ee8...a5fe728067264f58546b54e30daf3f2adb621107)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-12 01:42 UTC | @dependabot[bot] | deleted branch `dependabot/npm_and_yarn/prettier-3.10.1` | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
-| 2026-12-12 01:42 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/buildanywhere/pull/31) | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
-| 2026-12-12 01:42 UTC | @dependabot[bot] | labeled PR [#33](https://github.com/coccinella-labs/buildanywhere/pull/33) (×4) | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
-| 2026-12-12 01:42 UTC | @dependabot[bot] | created branch `dependabot/npm_and_yarn/prettier-3.10.2` | [coccinella-labs/buildanywhere](https://github.com/coccinella-labs/buildanywhere) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-13</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-14</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
