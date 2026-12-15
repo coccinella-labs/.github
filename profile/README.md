@@ -159,21 +159,21 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-15 05:54 UTC | @dependabot[bot] | labeled PR [#983](https://github.com/coccinella-labs/harper/pull/983) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-15 05:54 UTC | @dependabot[bot] | opened PR [#983](https://github.com/coccinella-labs/harper/pull/983) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-15 05:53 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/982) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-15 05:51 UTC | @dependabot[bot] | closed PR [#982](https://github.com/coccinella-labs/harper/pull/982) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-14 11:39 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/b9a146ddb24b4a153f1d2efe55f269293074a981...df650cb264801c1e6ef72fd977034049e4568056)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
 | 2026-12-14 11:33 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-353.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-353.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-14 09:19 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/3cdd9b5985b9ed27d214a37f778b49fcf5ab8481...219a5dd1450f6382c3642d3f996e2a7be24e7a72)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-14 08:35 UTC | @github-actions[bot] | published a release nightly-20261214-0835-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261214-0835-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-14 06:11 UTC | @dependabot[bot] | labeled PR [#982](https://github.com/coccinella-labs/harper/pull/982) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-14 06:11 UTC | @dependabot[bot] | created branch `dependabot/cargo/cargo-minor-patch-d8b0a93a30` | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-14 06:11 UTC | @dependabot[bot] | opened PR [#982](https://github.com/coccinella-labs/harper/pull/982) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-14 06:10 UTC | @dependabot[bot] | deleted branch `dependabot/cargo/cargo-minor-patch-57d0d47ad5` | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-14 06:10 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/981) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-14 06:08 UTC | @dependabot[bot] | closed PR [#981](https://github.com/coccinella-labs/harper/pull/981) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-13 18:00 UTC | @github-actions[bot] | published a release nightly-20261213 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261213)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
-| 2026-12-13 11:35 UTC | @coccinella-labs-harper[bot] | pushed ([diff](https://github.com/coccinella-labs/harper/compare/e3c812abb193fb1ebdfa4ddc58b6ce474e92d5ac...381891edf0b8be928e306cd4806d44781b154edc)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-13 11:17 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/7f844e56b3c15cbe65a518e86edbe3b3ece09bb5...453949a1b4199943e5e227ab076ba6f6b67cf742)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
-| 2026-12-13 11:12 UTC | @coccinella-labs-harper[bot] | closed issue [#943: \[chore\] Enable merge queue and consolidate workflow docs](https://github.com/coccinella-labs/harper/issues/943) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-13 11:12 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/943) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-13 10:53 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/af426d91441749a3e6dbd84600a42c31d345eab5...b9a146ddb24b4a153f1d2efe55f269293074a981)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
-| 2026-12-13 10:40 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-352.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-352.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-13 07:58 UTC | @github-actions[bot] | published a release nightly-20261213-0758-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261213-0758-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
-| 2026-12-13 05:01 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/4d323aa55915c9ccd12a8ae6f5262be0defff9a7...af0a4e0bef07c26a5c23fb592542a7bd46b0a74a)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-14 02:34 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/453949a1b4199943e5e227ab076ba6f6b67cf742...106f3cb10a9ab497c956b00dfdd7b65b3821d86f)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-14</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-15</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
