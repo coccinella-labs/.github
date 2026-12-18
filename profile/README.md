@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-18 10:01 UTC | @github-actions[bot] | published a release nightly-20261218 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261218)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-18 05:54 UTC | @dependabot[bot] | labeled PR [#984](https://github.com/coccinella-labs/harper/pull/984) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-18 05:54 UTC | @dependabot[bot] | opened PR [#984](https://github.com/coccinella-labs/harper/pull/984) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-18 05:54 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/983) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-18 03:37 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/965) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-18 03:37 UTC | @coccinella-labs-harper[bot] | closed issue [#964: \[audit\] Assess durable jobs, planning, orchestration, and…](https://github.com/coccinella-labs/harper/issues/964) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-18 03:37 UTC | @coccinella-labs-harper[bot] | created [a thread](https://github.com/coccinella-labs/harper/issues/964) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-18 03:37 UTC | @coccinella-labs-harper[bot] | closed issue [#963: \[audit\] Verify Harper's search and repository investigati…](https://github.com/coccinella-labs/harper/issues/963) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
