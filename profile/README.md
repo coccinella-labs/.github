@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-20 02:46 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-19 22:11 UTC | @github-actions[bot] | published a release nightly-20261219-2211-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261219-2211-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-19 09:26 UTC | @github-actions[bot] | published a release nightly-20261219 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261219)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-19 07:26 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/7cfa5f4b3a422f609220503ac509f77fd21140ca...934a4fce15e0dc31b620a6fbdb7c4b46f3fd09f5)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-18 13:38 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/9ebef3b0a872ec40ca91246b0cce8377447115e0...3eea4227d3dd9b460588ea1f0ed0666d54de533f)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-18 13:38 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/96f2f12756ad740e1f342f9953db3f55fb3cbd5e...d1240fe99699666b1c46d61d9d2869c9e851dc27)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-18 12:17 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/114c203938f8cf2377dbb5f8f74c55baf126e400...cc6161151d12e37b132f6b6e2b2380e11b3e9361)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
-| 2026-12-18 10:01 UTC | @github-actions[bot] | published a release nightly-20261218 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261218)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-19</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-20</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
