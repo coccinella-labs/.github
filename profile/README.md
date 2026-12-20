@@ -172,8 +172,8 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/77) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 02:46 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-19 22:11 UTC | @github-actions[bot] | published a release nightly-20261219-2211-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261219-2211-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-19 11:44 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/cc6161151d12e37b132f6b6e2b2380e11b3e9361...020776e54a2107452b61956e8ea74415cba9959e)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
 | 2026-12-19 09:26 UTC | @github-actions[bot] | published a release nightly-20261219 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261219)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
-| 2026-12-19 07:26 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/7cfa5f4b3a422f609220503ac509f77fd21140ca...934a4fce15e0dc31b620a6fbdb7c4b46f3fd09f5)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
