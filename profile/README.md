@@ -161,6 +161,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | --- | --- | --- | --- |
 | 2026-12-21 03:04 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-360.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-360.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-20 22:25 UTC | @github-actions[bot] | published a release nightly-20261220-2225-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261220-2225-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-20 09:38 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/72658ff931fdeaf380ea1df2216c27b0d5a877f9...1bf5fe04095940d496394b8c0b1814554f79eea9)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-20 09:33 UTC | @github-actions[bot] | published a release nightly-20261220 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261220)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#73: Bound completion input length in the shared request schema](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
@@ -172,8 +173,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#76: Return generic internal errors from the Express error handl…](https://github.com/coccinella-labs/ellis/issues/76) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#77: Bound provider status checks with a total deadline](https://github.com/coccinella-labs/ellis/issues/77) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/77) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 02:46 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2026-12-19 22:11 UTC | @github-actions[bot] | published a release nightly-20261219-2211-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261219-2211-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-20 05:53 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/871226186db78c07a0ce75f02e8bf8dbd117971e...f382a29bc369eecdc30eda52b9a1980beaf04999)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
