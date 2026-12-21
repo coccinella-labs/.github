@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-21 03:04 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-360.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-360.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-20 22:25 UTC | @github-actions[bot] | published a release nightly-20261220-2225-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261220-2225-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-20 09:33 UTC | @github-actions[bot] | published a release nightly-20261220 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261220)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#73: Bound completion input length in the shared request schema](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/77) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 02:46 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-359.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-19 22:11 UTC | @github-actions[bot] | published a release nightly-20261219-2211-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261219-2211-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
-| 2026-12-19 18:04 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/26bc7085aae660c2f04a40e4f4c83b0ee7f059d1...72a78c9a448084cb1342bcc5969b4eb9c2b6c1e0)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
