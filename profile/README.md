@@ -159,7 +159,14 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-22 04:45 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-361.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-361.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-22 01:28 UTC | @github-actions[bot] | published a release nightly-20261222-0127-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261222-0127-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-21 16:37 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/626a4051e1e9d1deab350adc3ae44b9d6d5e8dfc...1b9cf85ed1350b993f6379c8fe0ae13ba7463fe3)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-21 16:36 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/43efbd3d1c658f07abe6bbf7f523906b6a43e8a5...290a84a6644440c8ac0820f35559629ba8a7693e)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-21 03:04 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-360.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-360.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-21 01:56 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/b9342964b6582ea0a8ff3731e987bfa38c3ed859...6485661f4e7a58d45cc699a4760f97102e8a544c)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
+| 2026-12-21 00:10 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/aa11b4ce0439af76890dc23bafbf900e85f33d59...6f25a7ec5672d8db8461b37b1a7edb6604992854)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-20 23:00 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/ddc8237a0ffd8d0a8422e091f3943d1ce9bf851d...b9342964b6582ea0a8ff3731e987bfa38c3ed859)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-20 22:25 UTC | @github-actions[bot] | published a release nightly-20261220-2225-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261220-2225-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-20 11:37 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/f382a29bc369eecdc30eda52b9a1980beaf04999...f2caaa8b4cf7a75177d0e1350d6701cfe99f65b8)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-20 09:38 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/72658ff931fdeaf380ea1df2216c27b0d5a877f9...1bf5fe04095940d496394b8c0b1814554f79eea9)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
@@ -167,13 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#73: Bound completion input length in the shared request schema](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#74: Rate-limit the serverless provider status endpoint](https://github.com/coccinella-labs/ellis/issues/74) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/74) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#75: Require a distributed rate limiter for production serverles…](https://github.com/coccinella-labs/ellis/issues/75) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/75) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/76) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#76: Return generic internal errors from the Express error handl…](https://github.com/coccinella-labs/ellis/issues/76) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | labeled issue [#77: Bound provider status checks with a total deadline](https://github.com/coccinella-labs/ellis/issues/77) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-20 08:59 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/77) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
