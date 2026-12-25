@@ -159,8 +159,11 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-25 03:58 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-364.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-364.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-25 01:00 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/2ea79c42b15703d78f60c2df974532978157f0dd...5538e3908626f235e2d7441d27f151ae2f2ca99e)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-24 23:28 UTC | @github-actions[bot] | published a release nightly-20261224-2328-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261224-2328-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-24 21:55 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/39abc02a658aeb3385fcb6045ff2bb7251376e23...9043f2990236095b9a9e951ce1321cdbb0928024)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-24 20:45 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/8a184d1f362654e9b2033133a1811c5bd2cc0802...2ea79c42b15703d78f60c2df974532978157f0dd)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-24 13:33 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/579cf26cdd97a8a71bf3c941678c00c5188d3121...7788a22992b9397081bd026019e85eceb87bbb62)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
 | 2026-12-24 04:12 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/d0bba37ad7f131bde6e6b381e811e2d071d8ca90...26ec7caef3b4ae82cbbe7022dc337ef03ea7cf59)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
 | 2026-12-24 04:04 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-363.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-363.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -171,9 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-23 13:28 UTC | @EwertonLealBR | opened PR [#9](https://github.com/coccinella-labs/vertex/pull/9) | [coccinella-labs/vertex](https://github.com/coccinella-labs/vertex) |
 | 2026-12-23 13:26 UTC | @EwertonLealBR | forked to [EwertonLealBR/vertex](https://github.com/EwertonLealBR/vertex) | [coccinella-labs/vertex](https://github.com/coccinella-labs/vertex) |
 | 2026-12-23 13:24 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/6d7a0f02e430cec905f0613b9aaec49593873100...579cf26cdd97a8a71bf3c941678c00c5188d3121)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
-| 2026-12-23 10:29 UTC | @github-actions[bot] | published a release nightly-20261223 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261223)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
-| 2026-12-23 08:18 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/d7835251d7e35407b267842812b981b5b981b051...cfe1337b49686d770a8a307226e15d919baf867e)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
-| 2026-12-23 07:33 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/3fe05f8f8aa661cc04ac66af299695f3c353a770...b4de10109413fb0559f83b99ef769763ce275919)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
