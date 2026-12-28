@@ -159,6 +159,8 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-28 13:54 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/6c0266794758a3f3b63c308da98c9e3885217159...da9efc2f783dccfe3e0113a85cbe01345a660e7f)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2026-12-28 11:56 UTC | @github-actions[bot] | published a release nightly-20261228 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261228)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-28 06:13 UTC | @dependabot[bot] | labeled PR [#985](https://github.com/coccinella-labs/harper/pull/985) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-28 06:13 UTC | @dependabot[bot] | opened PR [#985](https://github.com/coccinella-labs/harper/pull/985) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-28 06:13 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/984) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -172,8 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-27 09:49 UTC | @github-actions[bot] | closed issue [#74: Rate-limit the serverless provider status endpoint](https://github.com/coccinella-labs/ellis/issues/74) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-27 09:49 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/74) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-27 09:49 UTC | @github-actions[bot] | closed issue [#75: Require a distributed rate limiter for production serverles…](https://github.com/coccinella-labs/ellis/issues/75) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-27 09:49 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/75) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
-| 2026-12-27 09:49 UTC | @github-actions[bot] | closed issue [#76: Return generic internal errors from the Express error handl…](https://github.com/coccinella-labs/ellis/issues/76) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
