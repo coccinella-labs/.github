@@ -159,6 +159,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-27 22:53 UTC | @github-actions[bot] | published a release nightly-20261227-2253-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261227-2253-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2026-12-27 12:55 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/1b07a05ebfa1724a159903fbcedff8911f51e60f...434c1e2db0e3ae6d1247b5fd0dec0944bbcd22de)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
 | 2026-12-27 09:49 UTC | @github-actions[bot] | created [a thread](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
 | 2026-12-27 09:49 UTC | @github-actions[bot] | closed issue [#73: Bound completion input length in the shared request schema](https://github.com/coccinella-labs/ellis/issues/73) | [coccinella-labs/ellis](https://github.com/coccinella-labs/ellis) |
@@ -173,7 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-27 03:16 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-366.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-366.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-27 00:21 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/9425916486f5752a8c4319d0ada0542db5e199b7...96cb08cef5441836fd961a9c46e8d0194a149848)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-27 00:20 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/0bf0269cd0e301f7b857a758a0af1613f45c2e5b...97a524533bae7a95b9aac3783c679edc3448b3d2)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
-| 2026-12-26 22:48 UTC | @github-actions[bot] | published a release nightly-20261226-2248-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261226-2248-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
@@ -181,7 +181,7 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <br>
 
 <p align="center">
-  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-27</sub><!-- LAST_UPDATED:END -->
+  <!-- LAST_UPDATED:START --><sub>Last updated: 2026-12-28</sub><!-- LAST_UPDATED:END -->
 </p>
 
 <!--
