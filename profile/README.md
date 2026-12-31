@@ -159,6 +159,9 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 <!-- ORG_ACTIVITY:START -->
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
+| 2026-12-31 04:11 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-370.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-370.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-31 00:28 UTC | @github-actions[bot] | published a release nightly-20261231-0027-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261231-0027-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
+| 2026-12-30 11:02 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/08eae334450ff910429a23afd88cae174f8141a5...7393e71f920cba3d1b4a334467577ca1a52a7571)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
 | 2026-12-30 11:01 UTC | @github-actions[bot] | published a release nightly-20261230 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261230)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
 | 2026-12-30 05:55 UTC | @dependabot[bot] | labeled PR [#986](https://github.com/coccinella-labs/harper/pull/986) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-30 05:55 UTC | @dependabot[bot] | opened PR [#986](https://github.com/coccinella-labs/harper/pull/986) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
@@ -168,12 +171,9 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2026-12-30 04:14 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/f70f1a7b5786a5cafe31c0e1e9a2ff5d3e79d31b...5c313c4035fd5f7d8fcc6dceb3826c17a8516c5c)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
 | 2026-12-30 04:04 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-369.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-369.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2026-12-30 03:20 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/2a8976cd51a006822c2415e95624a93aec78c219...08eae334450ff910429a23afd88cae174f8141a5)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
+| 2026-12-30 02:25 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/4d67e18f7a4cf412f5c73c4988aba7e92db5eb07...c0addb15b9ad731f6a09aa4cbbad5a968275f2b5)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 | 2026-12-30 00:40 UTC | @github-actions[bot] | published a release nightly-20261230-0039-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20261230-0039-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
-| 2026-12-29 17:39 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/.github/compare/4ff738deb165d7d6a5cdeffda34b77ae555bb858...2a8976cd51a006822c2415e95624a93aec78c219)) | [coccinella-labs/.github](https://github.com/coccinella-labs/.github) |
-| 2026-12-29 14:46 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/agentware/compare/54927102859f8a6d11418687b6c77bd537824cd1...eff44125591d96ac5ca5b063e0342c78f8cf243e)) | [coccinella-labs/agentware](https://github.com/coccinella-labs/agentware) |
-| 2026-12-29 14:31 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/065ddccdff9b50562340d88f9096a0e209b221cf...b53fdbd3f481fafa614f76d02f32d0f124d1fd55)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
-| 2026-12-29 11:29 UTC | @github-actions[bot] | published a release nightly-20261229 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20261229)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
-| 2026-12-29 05:14 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-368.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-368.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
+| 2026-12-29 21:43 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/b53fdbd3f481fafa614f76d02f32d0f124d1fd55...d311f91f0e70d5aef1162603159e9a043c3f6db1)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
