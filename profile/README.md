@@ -160,6 +160,8 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | Date | Actor | Activity | Repo |
 | --- | --- | --- | --- |
 | 2027-01-02 10:35 UTC | @github-actions[bot] | published a release nightly-20270102 ([link](https://github.com/coccinella-labs/diff-mac/releases/tag/nightly-20270102)) | [coccinella-labs/diff-mac](https://github.com/coccinella-labs/diff-mac) |
+| 2027-01-02 07:28 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/0493b18be50cc5a3956289b7aa964ad867f805c2...ac80053834c8e442494c4d7ee13fac90114b52d6)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
+| 2027-01-02 04:07 UTC | @coccinella-labs-bot[bot] | pushed ([diff](https://github.com/coccinella-labs/bot/compare/76862a1f845dddf778ec93473661b7ca16c3c8dc...8a6542bc3b3e41db6076e4d9d54954982996aad8)) | [coccinella-labs/bot](https://github.com/coccinella-labs/bot) |
 | 2027-01-02 04:01 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-372.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-372.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2027-01-02 00:44 UTC | @github-actions[bot] | published a release nightly-20270102-0044-e2916be ([link](https://github.com/coccinella-labs/diff/releases/tag/nightly-20270102-0044-e2916be)) | [coccinella-labs/diff](https://github.com/coccinella-labs/diff) |
 | 2027-01-01 18:42 UTC | @github-actions[bot] | pushed ([diff](https://github.com/coccinella-labs/harpertoken.github.io/compare/d65d3464f1fdf95e4b28d3587df42fc78de7f22f...bcc1c203d4cdc59a91173146c1321eb5f1da2f4f)) | [coccinella-labs/harpertoken.github.io](https://github.com/coccinella-labs/harpertoken.github.io) |
@@ -172,8 +174,6 @@ Training sources are public for [harpertoken](https://github.com/coccinella-labs
 | 2027-01-01 06:10 UTC | @dependabot[bot] | labeled PR [#987](https://github.com/coccinella-labs/harper/pull/987) (×4) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2027-01-01 06:10 UTC | @dependabot[bot] | opened PR [#987](https://github.com/coccinella-labs/harper/pull/987) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 | 2027-01-01 06:09 UTC | @dependabot[bot] | created [a thread](https://github.com/coccinella-labs/harper/pull/986) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2027-01-01 06:07 UTC | @dependabot[bot] | closed PR [#986](https://github.com/coccinella-labs/harper/pull/986) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
-| 2027-01-01 04:30 UTC | @github-actions[bot] | published a release nightly-c220e923415860999ebe71127ffe11c5573da97a-371.1 ([link](https://github.com/coccinella-labs/harper/releases/tag/nightly-c220e923415860999ebe71127ffe11c5573da97a-371.1)) | [coccinella-labs/harper](https://github.com/coccinella-labs/harper) |
 <!-- ORG_ACTIVITY:END -->
 
 </details>
